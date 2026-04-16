@@ -36,7 +36,7 @@ int main() {
         }
     } while (utilidades.autenticar(usuario, contrasena) != true);
     
-
+    cout << "╔══════════════════════════════════════════════════════════════╗" << endl;
 
     return 0;
 }
